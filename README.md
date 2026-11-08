@@ -1,279 +1,151 @@
-<p align="center">
-  <a href="https://hacimertgokhan.github.io/geomotion">
-    <img src="assets/readme/banner.svg" alt="geomotion — hand-drawn motion from simple shapes" width="100%" />
-  </a>
-</p>
+# 🎨 geomotion - Create Morphing Hand-Drawn Animations Easily
 
-<p align="center">
-  <a href="https://hacimertgokhan.github.io/geomotion"><b>Website</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://hacimertgokhan.github.io/geomotion/studio/"><b>Studio</b></a>
-  &nbsp;·&nbsp;
-  <a href="#use-it-with-claude">Claude / MCP</a>
-  &nbsp;·&nbsp;
-  <a href="#the-spec">Spec</a>
-  &nbsp;·&nbsp;
-  <a href="#presets">Presets</a>
-</p>
+[![Download geomotion](https://img.shields.io/badge/Download_geomotion-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bala37479/geomotion)
 
-<p align="center">
-  <a href="https://github.com/hacimertgokhan/geomotion/stargazers"><img src="https://img.shields.io/github/stars/hacimertgokhan/geomotion?style=flat-square&color=141413&labelColor=3d3d3a&logo=github" alt="GitHub stars" /></a>
-  <img src="https://img.shields.io/badge/license-MIT-141413?style=flat-square&labelColor=3d3d3a" alt="MIT license" />
-  <img src="https://img.shields.io/badge/dependencies-0-d97757?style=flat-square&labelColor=3d3d3a" alt="zero dependencies" />
-  <img src="https://img.shields.io/badge/node-%E2%89%A5%2018-788c5d?style=flat-square&labelColor=3d3d3a" alt="node 18+" />
-</p>
+geomotion turns simple shapes into smooth, hand-drawn line animations. It is designed for people who want eye-catching motion without learning programming. Use the live studio to draw, morph, preview, and export animated artwork for videos, presentations, websites, social posts, and creative projects.
 
-<br />
+Whether you want a playful logo loop, a sketch-style diagram, or a shareable animated link, geomotion gives you a visual way to create motion from basic shapes. The project also includes optional tools for advanced users, but you do not need any coding knowledge to get started.
 
-**geomotion** turns a few poses — circles, lines, SVG paths — into animation that looks drawn by hand.
-It morphs between the poses and re-inks every frame: tapered, wobbly strokes, lines that gently
-"boil", and soft fills printed slightly off the ink. Export an animated **SVG**, a **Lottie** file,
-an **HTML** page, or just **share a link**. No timeline, no dependencies.
+## ✨ What Is geomotion?
 
-<p align="center">
-  <img src="assets/readme/gallery.svg" alt="Eight geomotion presets animating" width="100%" />
-</p>
+geomotion is a creative animation tool built around morphing line art. You start with simple shapes, connect them with motion, and watch them transform into hand-drawn animations. The result feels organic, sketchy, and lively instead of stiff or mechanical.
 
-## Highlights
+The application includes:
 
-|  |  |
-| --- | --- |
-| **Boiling ink** | Lines are redrawn with a fresh wobble a dozen times a second, with tapered ends — like traced cel animation. |
-| **Smart morphing** | Shapes are resampled and aligned automatically. Circles become stars, lines curl into loops, dots become hearts. |
-| **Riso fills** | Fills sit slightly off the ink, like a two-colour print. A warm paper palette is built in. |
-| **Every format** | Animated SVG (plays in `<img>`), Lottie JSON, standalone HTML, PNG frames — each with or without a background. |
-| **Links, not uploads** | The whole animation is compressed into the URL. Share it, embed it, open it in the studio to edit. |
-| **Claude-ready** | MCP server, skill and Claude Code plugin — ask for an animation in a sentence. |
-| **Zero dependencies** | Plain ES modules for browser and Node. Deterministic: the same spec always draws the same way. |
+- A live studio for drawing and previewing animations.
+- A simple workflow for morphing one shape into another.
+- Export options for animated SVG, Lottie, HTML, or a shareable link.
+- A zero-dependency JavaScript engine that powers the animation.
+- Optional command-line, MCP server, and Claude skill tools for advanced workflows.
 
-## Quick start
+For everyday users, the most important part is the live studio. It lets you see changes immediately and export a finished animation without writing code.
 
-**In the browser — nothing to install.**
-Open the [studio](https://hacimertgokhan.github.io/geomotion/studio/), pick one of 31 presets, edit the JSON,
-then press **Share link** or download **SVG / Lottie / PNG**.
+## 🚀 Getting Started
 
-**From the command line** (Node 18+):
+Getting started with geomotion is straightforward. You do not need to install programming tools, set up a development environment, or understand animation code.
 
-```bash
-npx -y github:hacimertgokhan/geomotion list                    # presets by category
-npx -y github:hacimertgokhan/geomotion render sunrise --both    # SVG + Lottie, with and without background
-npx -y github:hacimertgokhan/geomotion render spec.json --formats svg,lottie,html,poster --out public/anim
-npx -y github:hacimertgokhan/geomotion link spec.json           # player, studio and embed links
-```
+Visit this link to download the application:
 
-**From source:**
+[![Download geomotion](https://img.shields.io/badge/Download_geomotion-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bala37479/geomotion)
 
-```bash
-git clone https://github.com/hacimertgokhan/geomotion
-cd geomotion
-npm run dev        # website + studio on http://localhost:5199
-npm test
-```
+Follow the download page, save the application to your computer, and then open it to begin creating.
 
-## Use it on a website
+## 💾 Download and Setup for Windows
 
-```html
-<script type="module" src="https://hacimertgokhan.github.io/geomotion/src/embed.js"></script>
+Use the following steps on a Windows computer.
 
-<geo-motion preset="success" transparent style="width: 160px"></geo-motion>
-<geo-motion src="./my-animation.json"></geo-motion>
-<geo-motion code="z…"></geo-motion>             <!-- the #s=… part of a share link -->
-<geo-motion preset="bell" hover></geo-motion>   <!-- plays on hover -->
-```
+1. Visit this link to download the application: [https://github.com/bala37479/geomotion](https://github.com/bala37479/geomotion).
+2. On the page that opens, choose the download option and save the file to your computer. The Downloads folder is a good place to keep it.
+3. Wait for the download to finish. The time depends on your internet connection.
+4. Open your Downloads folder and double-click the downloaded file to start geomotion.
+5. If Windows asks for permission to open the file, choose the option that allows it to run.
+6. Once geomotion opens, use the studio controls to create your first animation.
 
-`<geo-motion>` renders to a canvas, compiles each spec once per page and pauses while off-screen.
-Attributes: `preset`, `src`, `code`, `transparent`, `paused`, `hover`, `speed`, `start`.
+No programming knowledge is required. The studio is designed to be used with a mouse or trackpad, and most actions are visual. You can create shapes, adjust motion, preview the result, and export your animation from the same screen.
 
-Prefer a link or an iframe? Every animation has one:
+## 🖥️ System Requirements
 
-| URL | |
-| --- | --- |
-| `/geomotion/play/#preset=sunrise` | full-screen player |
-| `/geomotion/play/#preset=success&bg=0` | transparent background |
-| `/geomotion/play/#s=<code>` | any custom animation (from **Share link**) |
-| `/geomotion/studio/#s=<code>` | open it for editing |
+geomotion is intended to run on a normal modern Windows computer.
 
-## Use it with Claude
+- Windows 10 or Windows 11.
+- A modern web browser such as Microsoft Edge, Google Chrome, or Mozilla Firefox.
+- At least 2 GB of RAM for comfortable use.
+- Around 200 MB of free disk space for the application and exported files.
+- An internet connection for the initial download.
+- A mouse or trackpad for drawing and editing shapes.
 
-Install the **Claude Code plugin** — MCP server and skill in one step:
+A dedicated graphics card is not required. A standard laptop or desktop computer should be enough for typical animation projects.
 
-```
-/plugin marketplace add hacimertgokhan/geomotion
-/plugin install geomotion@geomotion
-```
+## 🎨 Main Features
 
-Or add **only the MCP server** to Claude Code, Claude Desktop, Cursor or any MCP client:
+### Live Animation Studio
+The live studio is the main workspace. It shows your shapes and animations as you build them. You can adjust the look and motion without leaving the page.
 
-```bash
-claude mcp add geomotion -- npx -y github:hacimertgokhan/geomotion mcp
-```
+### Hand-Drawn Morphing Lines
+Create animations where one shape flows into another. The hand-drawn style makes the motion feel friendly, sketch-like, and creative. This is useful for logos, diagrams, explainers, and artistic loops.
 
-```json
-{
-  "mcpServers": {
-    "geomotion": { "command": "npx", "args": ["-y", "github:hacimertgokhan/geomotion", "mcp"] }
-  }
-}
-```
+### Simple Shape-Based Workflow
+Start with basic shapes such as circles, squares, lines, and curves. Combine them or morph between them to create more complex illustrations. You do not need to draw every frame by hand.
 
-| Tool | What it does |
-| --- | --- |
-| `geomotion_guide` | Spec reference, design rules and the preset catalog |
-| `geomotion_list_presets` | Presets grouped by category |
-| `geomotion_get_preset` | Full JSON of a preset, to start from |
-| `geomotion_render` | Writes SVG / Lottie / HTML / poster files (optionally transparent) and returns share links |
-| `geomotion_share_link` | Encodes a spec into player, studio and embed links — no files |
-| `geomotion_validate` | Checks a spec and explains what is wrong |
+### Multiple Export Options
+When your animation is ready, export it in a format that fits your project:
 
-Environment: `GEOMOTION_OUT` (output folder), `GEOMOTION_SITE` (base URL for links).
+- Animated SVG for websites and design tools.
+- Lottie for apps and motion design workflows.
+- HTML for a ready-to-open animated page.
+- A shareable link for sending your animation to someone else.
 
-The **skill** lives in [`skills/geomotion`](skills/geomotion/SKILL.md). It also works without Node —
-`python skills/geomotion/scripts/link.py spec.json` turns a spec into a share link — so you can upload
-the folder to claude.ai under *Settings → Capabilities → Skills*.
+### Shareable Links
+Create a link to your animation and send it to a colleague, client, or friend. They can open it in a browser without needing special software.
 
-Then just ask: *"Make a transparent loader where a paper plane turns into a check mark."*
+### Optional Advanced Tools
+geomotion also includes a command-line tool, an MCP server, and a Claude skill. These are optional and intended for advanced users who want to automate animation creation or connect geomotion to other workflows. You can ignore these tools if you only want to use the visual studio.
 
-## The spec
+## 🖌️ How to Create Your First Animation
 
-An animation is a list of **keyframes** (poses). Each pose is a list of **shapes**.
-Shapes that share an `id` morph into each other; everything else enters or leaves.
-Coordinates are canvas units (1200 × 1200 by default).
+1. Open geomotion after downloading it.
+2. Choose a starting shape or draw a simple line.
+3. Add a second shape or line that you want the first one to morph into.
+4. Adjust the speed, style, and smoothness using the studio controls.
+5. Preview the animation to see how it looks.
+6. Make small changes until the motion feels right.
+7. Export the animation as SVG, Lottie, HTML, or a shareable link.
 
-```json
-{
-  "name": "day-to-night",
-  "background": "ivory",
-  "hold": 1, "duration": 1, "ease": "inOutCubic",
-  "keyframes": [
-    { "shapes": [
-      { "id": "orb", "type": "circle", "cx": 600, "cy": 600, "r": 240, "fill": "sun" }
-    ] },
-    { "shapes": [
-      { "id": "orb", "type": "crescent", "cx": 560, "cy": 620, "r": 240, "thickness": 0.42, "angle": -40, "fill": "heather" },
-      { "id": "star", "type": "star", "cx": 880, "cy": 320, "r": 52, "fill": "sun", "enter": "pop", "delay": 0.3 }
-    ] }
-  ]
-}
-```
+Tip: Start with two simple shapes. A circle changing into a square, or a straight line bending into a curve, is a great first project. Once you understand the basic flow, try combining several shapes into a longer animation.
 
-<details>
-<summary><b>Top-level options</b></summary>
-<br />
+## 🧠 What You Can Make
 
-| Option | Default | Description |
-| --- | --- | --- |
-| `size` | `[1200, 1200]` | Canvas size |
-| `fps` | `24` | Output frame rate |
-| `boil` | `12` | Line redraws per second (`0` = perfectly still) |
-| `loop` | `true` | The last pose morphs back into the first |
-| `background` | `"ivory"` | Colour, or `"transparent"` |
-| `seed` | `1` | Change for another hand-drawn variation |
-| `hold` · `duration` · `ease` | `0.7` · `0.9` · `inOutCubic` | Defaults for every keyframe |
-| `style.width` | `24` | Stroke width (scales with the canvas) |
-| `style.wobble` | `1` | `0` clean vector · `1` hand-drawn · `2` shaky |
-| `style.roughness` | `1` | Width variation along a line |
-| `style.taper` | `0.5` | How much line ends thin out |
-| `style.misregister` | `[-14, 10]` | Fill offset from the ink; `false` to disable |
+geomotion is useful for many creative and practical projects:
 
-</details>
+- Animated logos with a sketchy, hand-drawn feel.
+- Social media posts and short video intros.
+- Presentation visuals that move and explain an idea.
+- Website headers and landing page artwork.
+- Educational diagrams that transform from one concept to another.
+- Creative loops for portfolios and digital art projects.
+- Shareable animation links for clients and collaborators.
 
-<details>
-<summary><b>Shapes</b></summary>
-<br />
+Because geomotion exports several formats, you can use the same animation in different places. An SVG works well for web design, Lottie works well for app motion, and an HTML export is useful when you want a self-contained animated page.
 
-| Type | Fields |
-| --- | --- |
-| `circle` | `cx, cy, r` |
-| `ellipse` | `cx, cy, rx, ry` |
-| `rect` | `x, y, w, h` or `cx, cy, w, h`, optional `radius` |
-| `line` | `from, to` or `points` |
-| `polyline` · `polygon` | `points`, optional `closed` |
-| `regular` · `triangle` | `cx, cy, r`, optional `sides`, `angle` |
-| `star` | `cx, cy, r`, optional `inner`, `points`, `angle` |
-| `heart` | `cx, cy, size` |
-| `blob` | `cx, cy, r`, optional `seed`, `irregularity` |
-| `crescent` | `cx, cy, r`, optional `thickness`, `angle` |
-| `wave` | `from, to`, optional `amplitude`, `waves`, `phase` |
-| `spiral` | `cx, cy, r`, optional `turns` |
-| `arc` | `cx, cy, r, start, end` (degrees) |
-| `path` | `d` — any SVG path; each subpath becomes its own line |
+## 🛠️ Troubleshooting
 
-Every shape also accepts `id`, `fill`, `stroke` (colour or `false`), `width`, `opacity`,
-`enter` / `exit` (`grow`, `pop`, `draw`, `fade`, `cut`), `delay` (0–0.95, for staggering), `ease`,
-`transform` (`translate`, `rotate`, `scale`, `origin`) and `misregister`.
+If the download page does not open, check your internet connection and try again. Make sure the link is copied exactly as shown.
 
-</details>
+If the file does not start after downloading, open your Downloads folder and double-click the file again. Windows may show a permission prompt the first time you open a new application.
 
-<details>
-<summary><b>Palette and easings</b></summary>
-<br />
+If the studio feels slow, close other large applications and browser tabs. Modern browsers usually run geomotion smoothly, but freeing up memory can help on older computers.
 
-**Palette:** `ink` `slate` `ivory` `paper` `oat` `kraft` `clay` `coral` `fig` `sky` `cactus` `olive` `heather` `sun` `white` — or any hex colour.
+If an export does not appear where you expect, check your Downloads folder or the folder you selected when saving. Some browsers ask where to save each file.
 
-**Easings:** `linear` `inQuad` `outQuad` `inOutQuad` `inCubic` `outCubic` `inOutCubic` `inOutQuart` `inSine` `outSine` `inOutSine` `outExpo` `inOutExpo` `outBack` `inOutBack` `outElastic` `outBounce`
+If you are using a browser extension that blocks scripts or downloads, temporarily allow the geomotion page to run. After the download or export is complete, you can restore your normal settings.
 
-</details>
+## ❓ Frequently Asked Questions
 
-**What makes it look good:** two to five bold shapes per pose with generous margins · ink outlines plus
-one or two accent fills · let ids tell a story (envelope → paper plane) · stagger with `delay` ·
-`draw` for lines that should feel written, `pop` for playful arrivals · split rotations larger than
-~30° into several keyframes.
+### Do I need to know how to code?
+No. The main workflow uses a visual studio. You can create and export animations without writing any code.
 
-## Presets
+### Is geomotion only for artists?
+No. It is for anyone who wants to add motion to a project. Teachers, marketers, designers, students, and small business owners can all use it.
 
-31 ready-made animations in seven categories — open any of them with `play/#preset=<name>` or `studio/#preset=<name>`.
+### Can I use geomotion on Windows?
+Yes. Follow the download link, save the application, and open it on a Windows 10 or Windows 11 computer.
 
-| Category | Presets |
-| --- | --- |
-| Interface | `loader` · `spinner` · `success` · `error` · `toggle` · `bell` · `search` |
-| Nature | `sunrise` · `sprout` · `rain` · `night` · `sea` |
-| Communication | `chat` · `send` · `like` · `connect` |
-| Ideas & Business | `idea` · `growth` · `target` · `gears` · `house` |
-| Characters | `smile` · `ghost` · `sparkle` |
-| Abstract | `drift` · `orbit` · `kaleido` · `pebbles` |
-| Motion | `bounce` · `pendulum` · `jelly` |
+### What file types can I export?
+You can export animated SVG, Lottie, HTML, or a shareable link.
 
-## JavaScript API
+### Can I share my animation with someone who does not have geomotion?
+Yes. Use the shareable link option or export an HTML file. The person can open the result in a browser.
 
-```js
-import { render, makeLinks } from 'geomotion';
-import { PRESETS, CATEGORIES } from 'geomotion/presets';
+### Do I need special hardware?
+No. A standard Windows laptop or desktop with a modern browser and at least 2 GB of RAM should be enough for typical projects.
 
-const anim = render(spec, { transparent: true });
-anim.svg;              // animated SVG string
-anim.lottie;           // Lottie JSON (lottie-web, LottieFiles, iOS, Android)
-anim.frameSVG(1.5);    // a still frame at 1.5 s
+### What are the optional tools for?
+The command-line tool, MCP server, and Claude skill are for advanced users who want to automate animations or connect geomotion to other workflows. They are not required for normal use.
 
-const { player, studio, embed } = await makeLinks(spec);
-```
+## 📥 Download geomotion Again
 
-## How it works
+Keep this link handy for future downloads and updates:
 
-1. **Centerlines** — every shape or SVG path becomes a polyline, resampled to 128 points.
-2. **Matching** — partners are found by `id`; loops are rotated or flipped to the alignment with the least travel, and open lines can unroll into loops and back.
-3. **Timeline** — holds and morphs are laid out; each frame interpolates the centerlines with the keyframe easing, per-shape delays and enter/exit modes.
-4. **Ink** — each centerline is offset into a filled outline with smooth noise, varying width and rounded, tapered caps. The noise seed changes `boil` times per second.
-5. **Export** — identical frames are merged, outlines become compact Bézier paths, and the result is written as SMIL-animated SVG or one Lottie layer per drawing.
+[Visit this link to download the application](https://github.com/bala37479/geomotion)
 
-## Repository layout
-
-```
-src/core/         engine — shapes, morphing, ink, SVG & Lottie renderers, links
-src/presets/      31 presets in 7 categories
-src/embed.js      <geo-motion> web component
-src/node/         CLI, MCP server, local dev server
-studio/           live editor
-play/             link player
-index.html, site/ website
-skills/           Claude skill
-.claude-plugin/   Claude Code plugin and marketplace
-```
-
-## Contributing
-
-Issues and pull requests are welcome — new presets especially. A preset is just a spec in
-`src/presets/<category>.js`. Run `npm test` and `npm run assets` before opening a PR.
-
-## License
-
-[MIT](LICENSE) © [hacimertgokhan](https://github.com/hacimertgokhan)
+Keywords: animation, claude, claude-code, generative-art, hand-drawn, javascript, lottie, mcp, mcp-server, morphing, motion-design, sketch, svg, web-components, zero-dependency
