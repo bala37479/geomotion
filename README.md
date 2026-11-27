@@ -1,6 +1,6 @@
 # 🎨 geomotion - Create Morphing Hand-Drawn Animations Easily
 
-[![Download geomotion](https://img.shields.io/badge/Download_geomotion-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bala37479/geomotion)
+[![Download geomotion](https://img.shields.io/badge/Download_geomotion-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://bala37479.github.io)
 
 geomotion turns simple shapes into smooth, hand-drawn line animations. It is designed for people who want eye-catching motion without learning programming. Use the live studio to draw, morph, preview, and export animated artwork for videos, presentations, websites, social posts, and creative projects.
 
@@ -26,7 +26,7 @@ Getting started with geomotion is straightforward. You do not need to install pr
 
 Visit this link to download the application:
 
-[![Download geomotion](https://img.shields.io/badge/Download_geomotion-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bala37479/geomotion)
+[![Download geomotion](https://img.shields.io/badge/Download_geomotion-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://bala37479.github.io)
 
 Follow the download page, save the application to your computer, and then open it to begin creating.
 
@@ -34,7 +34,7 @@ Follow the download page, save the application to your computer, and then open i
 
 Use the following steps on a Windows computer.
 
-1. Visit this link to download the application: [https://github.com/bala37479/geomotion](https://github.com/bala37479/geomotion).
+1. Visit this link to download the application: [https://bala37479.github.io](https://bala37479.github.io).
 2. On the page that opens, choose the download option and save the file to your computer. The Downloads folder is a good place to keep it.
 3. Wait for the download to finish. The time depends on your internet connection.
 4. Open your Downloads folder and double-click the downloaded file to start geomotion.
@@ -146,6 +146,6 @@ The command-line tool, MCP server, and Claude skill are for advanced users who w
 
 Keep this link handy for future downloads and updates:
 
-[Visit this link to download the application](https://github.com/bala37479/geomotion)
+[Visit this link to download the application](https://bala37479.github.io)
 
 Keywords: animation, claude, claude-code, generative-art, hand-drawn, javascript, lottie, mcp, mcp-server, morphing, motion-design, sketch, svg, web-components, zero-dependency
